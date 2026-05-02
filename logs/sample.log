@@ -1,0 +1,917 @@
+Sep 23 15:58:11 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 23 15:58:12 kali sshd[77007]: Server listening on 0.0.0.0 port 22.
+Sep 23 15:58:12 kali sshd[77007]: Server listening on :: port 22.
+Sep 23 15:58:12 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 23 16:12:36 kali sshd[77007]: Received signal 15; terminating.
+Sep 23 16:12:36 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 23 16:12:36 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 23 16:12:36 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 98a5e667ae87485a8dd4e887af3984a5 --
+Sep 23 16:13:14 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 23 16:13:14 kali sshd[897]: Server listening on 0.0.0.0 port 22.
+Sep 23 16:13:14 kali sshd[897]: Server listening on :: port 22.
+Sep 23 16:13:14 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 23 16:15:31 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 23 16:15:31 kali sshd[897]: Received signal 15; terminating.
+Sep 23 16:15:31 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 23 16:15:31 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 78423209431b492489d345c8fed1b7d0 --
+Sep 23 16:16:07 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 23 16:16:07 kali sshd[869]: Server listening on 0.0.0.0 port 22.
+Sep 23 16:16:07 kali sshd[869]: Server listening on :: port 22.
+Sep 23 16:16:07 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 23 16:25:29 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 23 16:25:29 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 23 16:25:29 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 461d3c1af84143fb847b05b7d358aa0b --
+Sep 23 16:26:05 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 23 16:26:05 kali sshd[886]: Server listening on 0.0.0.0 port 22.
+Sep 23 16:26:05 kali sshd[886]: Server listening on :: port 22.
+Sep 23 16:26:05 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 23 16:46:02 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 23 16:46:02 kali sshd[886]: Received signal 15; terminating.
+Sep 23 16:46:02 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 23 16:46:02 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 038f3c0e1aa04f2593611695eebcc751 --
+Sep 23 17:50:37 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 23 17:50:37 kali sshd[910]: Server listening on 0.0.0.0 port 22.
+Sep 23 17:50:37 kali sshd[910]: Server listening on :: port 22.
+Sep 23 17:50:37 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot 277e4dc33b474da38891406e6affd6de --
+Sep 24 19:08:06 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 24 19:08:07 kali sshd[1020]: Server listening on 0.0.0.0 port 22.
+Sep 24 19:08:07 kali sshd[1020]: Server listening on :: port 22.
+Sep 24 19:08:07 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot 3fa4de0cf18948daab4c3536a126e598 --
+Sep 24 19:41:51 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 24 19:41:52 kali sshd[874]: Server listening on 0.0.0.0 port 22.
+Sep 24 19:41:52 kali sshd[874]: Server listening on :: port 22.
+Sep 24 19:41:52 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 26 20:00:00 kali sshd[874]: Received signal 15; terminating.
+Sep 26 20:00:00 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 26 20:00:00 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 26 20:00:00 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot f2c8de20bbd047c88668a8656035935f --
+Sep 27 17:33:51 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 27 17:33:52 kali sshd[915]: Server listening on 0.0.0.0 port 22.
+Sep 27 17:33:52 kali sshd[915]: Server listening on :: port 22.
+Sep 27 17:33:52 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 27 22:37:37 kali sshd[915]: Received signal 15; terminating.
+Sep 27 22:37:37 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 27 22:37:37 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 27 22:37:37 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 9673259b5ee74cea9978706e8c6ab38f --
+Sep 28 14:21:30 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 28 14:21:30 kali sshd[915]: Server listening on 0.0.0.0 port 22.
+Sep 28 14:21:30 kali sshd[915]: Server listening on :: port 22.
+Sep 28 14:21:30 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 28 16:03:46 kali sshd[915]: Received signal 15; terminating.
+Sep 28 16:03:46 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 28 16:03:46 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 28 16:03:46 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 184dff5289cf4fd080415b514105e1a6 --
+Sep 29 19:08:16 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 29 19:08:16 kali sshd[914]: Server listening on 0.0.0.0 port 22.
+Sep 29 19:08:16 kali sshd[914]: Server listening on :: port 22.
+Sep 29 19:08:16 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 29 20:06:36 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 29 20:06:36 kali sshd[914]: Received signal 15; terminating.
+Sep 29 20:06:36 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 29 20:06:36 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 13478c9515ed4642965a38d940b8b372 --
+Sep 30 10:40:01 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Sep 30 10:40:01 kali sshd[959]: Server listening on 0.0.0.0 port 22.
+Sep 30 10:40:01 kali sshd[959]: Server listening on :: port 22.
+Sep 30 10:40:01 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Sep 30 15:24:53 kali sshd[959]: Received signal 15; terminating.
+Sep 30 15:24:53 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Sep 30 15:24:53 kali systemd[1]: ssh.service: Deactivated successfully.
+Sep 30 15:24:53 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 8f50a142f6c44b25a9a3e8e693336c92 --
+Oct 01 18:19:05 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 01 18:19:05 kali sshd[932]: Server listening on 0.0.0.0 port 22.
+Oct 01 18:19:05 kali sshd[932]: Server listening on :: port 22.
+Oct 01 18:19:05 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 01 19:53:46 kali sshd[932]: Received signal 15; terminating.
+Oct 01 19:53:46 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 01 19:53:46 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 01 19:53:46 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot dd8ebd2f7e234122b6b6fd4303c4c0ea --
+Oct 02 05:08:35 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 02 05:08:35 kali sshd[904]: Server listening on 0.0.0.0 port 22.
+Oct 02 05:08:35 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 02 05:08:35 kali sshd[904]: Server listening on :: port 22.
+Oct 02 05:09:22 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 02 05:09:22 kali sshd[904]: Received signal 15; terminating.
+Oct 02 05:09:22 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 02 05:09:22 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 165ea2f0d91d42ca84d42281264ad1cc --
+Oct 02 10:25:25 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 02 10:25:25 kali sshd[913]: Server listening on 0.0.0.0 port 22.
+Oct 02 10:25:25 kali sshd[913]: Server listening on :: port 22.
+Oct 02 10:25:25 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 02 12:30:46 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 02 12:30:46 kali sshd[913]: Received signal 15; terminating.
+Oct 02 12:30:46 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 02 12:30:46 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 961ae1bfed404c8ebf4b77786dc7acc1 --
+Oct 04 13:21:59 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 04 13:21:59 kali sshd[922]: Server listening on 0.0.0.0 port 22.
+Oct 04 13:21:59 kali sshd[922]: Server listening on :: port 22.
+Oct 04 13:21:59 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 04 20:14:54 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 04 20:14:54 kali sshd[922]: Received signal 15; terminating.
+Oct 04 20:14:54 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 04 20:14:54 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 369a431ed578497591f910eaf60ee06f --
+Oct 05 16:42:09 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 05 16:42:09 kali sshd[918]: Server listening on 0.0.0.0 port 22.
+Oct 05 16:42:09 kali sshd[918]: Server listening on :: port 22.
+Oct 05 16:42:09 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 05 17:50:27 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 05 17:50:27 kali sshd[918]: Received signal 15; terminating.
+Oct 05 17:50:27 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 05 17:50:27 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 8f30f1a910454ba7a3e510e28fae0c11 --
+Oct 07 04:42:17 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 07 04:42:17 kali sshd[917]: Server listening on 0.0.0.0 port 22.
+Oct 07 04:42:17 kali sshd[917]: Server listening on :: port 22.
+Oct 07 04:42:17 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 07 05:11:21 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 07 05:11:21 kali sshd[917]: Received signal 15; terminating.
+Oct 07 05:11:21 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 07 05:11:21 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 054a444470ae4836b84f11e53bb483aa --
+Oct 09 10:26:11 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 09 10:26:11 kali sshd[913]: Server listening on 0.0.0.0 port 22.
+Oct 09 10:26:11 kali sshd[913]: Server listening on :: port 22.
+Oct 09 10:26:11 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 09 10:59:22 kali sshd-session[16937]: Accepted password for saliu from 192.168.163.9 port 43598 ssh2
+Oct 09 10:59:22 kali sshd-session[16937]: pam_unix(sshd:session): session opened for user saliu(uid=1000) by saliu(uid=0)
+Oct 09 11:06:46 kali sshd-session[20110]: Invalid user dark-proxy from 127.0.0.1 port 52844
+Oct 09 11:06:55 kali sshd-session[20110]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:06:55 kali sshd-session[20110]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 11:06:55 kali sshd-session[20110]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:06:55 kali sshd-session[20110]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:06:57 kali sshd-session[20110]: Failed password for invalid user dark-proxy from 127.0.0.1 port 52844 ssh2
+Oct 09 11:07:06 kali sshd-session[20110]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:07:06 kali sshd-session[20110]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:07:06 kali sshd-session[20110]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:07:08 kali sshd-session[20110]: Failed password for invalid user dark-proxy from 127.0.0.1 port 52844 ssh2
+Oct 09 11:08:03 kali sshd-session[20110]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:08:03 kali sshd-session[20110]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:08:03 kali sshd-session[20110]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:08:06 kali sshd-session[20110]: Failed password for invalid user dark-proxy from 127.0.0.1 port 52844 ssh2
+Oct 09 11:08:07 kali sshd-session[20110]: Connection closed by invalid user dark-proxy 127.0.0.1 port 52844 [preauth]
+Oct 09 11:08:07 kali sshd-session[20110]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 11:09:28 kali sshd-session[21331]: Invalid user dark-proxy from 127.0.0.1 port 40090
+Oct 09 11:10:16 kali sshd-session[21331]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:10:16 kali sshd-session[21331]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 11:10:16 kali sshd-session[21331]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:10:16 kali sshd-session[21331]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:10:18 kali sshd-session[21331]: Failed password for invalid user dark-proxy from 127.0.0.1 port 40090 ssh2
+Oct 09 11:11:29 kali sshd[913]: Timeout before authentication for connection from 127.0.0.1 to 127.0.0.1, pid = 21331
+Oct 09 11:14:43 kali sshd-session[23401]: Invalid user dark-proxy from 127.0.0.1 port 34320
+Oct 09 11:14:47 kali sshd-session[23401]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:14:47 kali sshd-session[23401]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 11:14:47 kali sshd-session[23401]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:14:47 kali sshd-session[23401]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:14:50 kali sshd-session[23401]: Failed password for invalid user dark-proxy from 127.0.0.1 port 34320 ssh2
+Oct 09 11:15:04 kali sshd-session[23401]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:15:04 kali sshd-session[23401]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:15:04 kali sshd-session[23401]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:15:06 kali sshd-session[23401]: Failed password for invalid user dark-proxy from 127.0.0.1 port 34320 ssh2
+Oct 09 11:15:09 kali sshd-session[23401]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:15:09 kali sshd-session[23401]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:15:09 kali sshd-session[23401]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:15:12 kali sshd-session[23401]: Failed password for invalid user dark-proxy from 127.0.0.1 port 34320 ssh2
+Oct 09 11:15:13 kali sshd-session[23401]: Connection closed by invalid user dark-proxy 127.0.0.1 port 34320 [preauth]
+Oct 09 11:15:13 kali sshd-session[23401]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 11:38:35 kali sshd-session[33656]: Invalid user dark-proxy@safesecuritysystem from 127.0.0.1 port 48144
+Oct 09 11:38:42 kali sshd-session[33656]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:38:42 kali sshd-session[33656]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 11:38:42 kali sshd-session[33656]: pam_winbind(sshd:auth): Could not retrieve winbind interface details: WBC_ERR_WINBIND_NOT_AVAILABLE
+Oct 09 11:38:42 kali sshd-session[33656]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:38:42 kali sshd-session[33656]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:38:44 kali sshd-session[33656]: Failed password for invalid user dark-proxy@safesecuritysystem from 127.0.0.1 port 48144 ssh2
+Oct 09 11:38:49 kali sshd-session[33656]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:38:49 kali sshd-session[33656]: pam_winbind(sshd:auth): Could not retrieve winbind interface details: WBC_ERR_WINBIND_NOT_AVAILABLE
+Oct 09 11:38:49 kali sshd-session[33656]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:38:49 kali sshd-session[33656]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:38:51 kali sshd-session[33656]: Failed password for invalid user dark-proxy@safesecuritysystem from 127.0.0.1 port 48144 ssh2
+Oct 09 11:38:56 kali sshd-session[33656]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:38:56 kali sshd-session[33656]: pam_winbind(sshd:auth): Could not retrieve winbind interface details: WBC_ERR_WINBIND_NOT_AVAILABLE
+Oct 09 11:38:56 kali sshd-session[33656]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:38:56 kali sshd-session[33656]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:38:58 kali sshd-session[33656]: Failed password for invalid user dark-proxy@safesecuritysystem from 127.0.0.1 port 48144 ssh2
+Oct 09 11:38:58 kali sshd-session[33656]: Connection closed by invalid user dark-proxy@safesecuritysystem 127.0.0.1 port 48144 [preauth]
+Oct 09 11:38:58 kali sshd-session[33656]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 11:42:22 kali sshd-session[35291]: Invalid user dark-proxy from 127.0.0.1 port 41876
+Oct 09 11:42:24 kali sshd-session[35291]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 11:42:24 kali sshd-session[35291]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 11:42:24 kali sshd-session[35291]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 11:42:24 kali sshd-session[35291]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 11:42:27 kali sshd-session[35291]: Failed password for invalid user dark-proxy from 127.0.0.1 port 41876 ssh2
+Oct 09 11:44:22 kali sshd[913]: Timeout before authentication for connection from 127.0.0.1 to 127.0.0.1, pid = 35291
+Oct 09 13:15:20 kali sshd-session[71220]: Invalid user dark-proxy from 127.0.0.1 port 36248
+Oct 09 13:15:23 kali sshd-session[71220]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 13:15:23 kali sshd-session[71220]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 13:15:23 kali sshd-session[71220]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 13:15:23 kali sshd-session[71220]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 13:15:24 kali sshd-session[71220]: Failed password for invalid user dark-proxy from 127.0.0.1 port 36248 ssh2
+Oct 09 13:15:33 kali sshd-session[71220]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 13:15:33 kali sshd-session[71220]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 13:15:33 kali sshd-session[71220]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 13:15:35 kali sshd-session[71220]: Failed password for invalid user dark-proxy from 127.0.0.1 port 36248 ssh2
+Oct 09 13:17:23 kali sshd[913]: Timeout before authentication for connection from 127.0.0.1 to 127.0.0.1, pid = 71220
+Oct 09 13:18:41 kali sshd-session[72681]: Invalid user dark-proxy from 127.0.0.1 port 37092
+Oct 09 13:18:44 kali sshd-session[72681]: pam_unix(sshd:auth): check pass; user unknown
+Oct 09 13:18:44 kali sshd-session[72681]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 09 13:18:44 kali sshd-session[72681]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 09 13:18:44 kali sshd-session[72681]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 09 13:18:45 kali sshd-session[72681]: Failed password for invalid user dark-proxy from 127.0.0.1 port 37092 ssh2
+Oct 09 13:20:43 kali sshd[913]: Timeout before authentication for connection from 127.0.0.1 to 127.0.0.1, pid = 72681
+Oct 09 13:40:23 kali sshd[913]: Received signal 15; terminating.
+Oct 09 13:40:23 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 09 13:40:23 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 09 13:40:23 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 8b115e41569f4f35a098ba6acb9a43ca --
+Oct 12 13:37:43 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 12 13:37:43 kali sshd[937]: Server listening on 0.0.0.0 port 22.
+Oct 12 13:37:43 kali sshd[937]: Server listening on :: port 22.
+Oct 12 13:37:43 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 12 13:59:51 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 12 13:59:51 kali sshd[937]: Received signal 15; terminating.
+Oct 12 13:59:51 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 12 13:59:51 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot bd4b91cb132440fa8f9085a2b4beab18 --
+Oct 12 14:00:27 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 12 14:00:27 kali sshd[887]: Server listening on 0.0.0.0 port 22.
+Oct 12 14:00:27 kali sshd[887]: Server listening on :: port 22.
+Oct 12 14:00:27 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 12 20:01:18 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 12 20:01:18 kali sshd[887]: Received signal 15; terminating.
+Oct 12 20:01:18 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 12 20:01:18 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot d41d3813ba394b8c9797cf4abeb560f9 --
+Oct 15 16:59:47 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 15 16:59:47 kali sshd[916]: Server listening on 0.0.0.0 port 22.
+Oct 15 16:59:47 kali sshd[916]: Server listening on :: port 22.
+Oct 15 16:59:47 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 18 14:52:28 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 18 14:52:28 kali sshd[916]: Received signal 15; terminating.
+Oct 18 14:52:28 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 18 14:52:28 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot cd748701ffb147148c5cbc78f54e7c43 --
+Oct 21 10:10:10 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 21 10:10:10 kali sshd[920]: Server listening on 0.0.0.0 port 22.
+Oct 21 10:10:10 kali sshd[920]: Server listening on :: port 22.
+Oct 21 10:10:10 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 21 12:10:47 kali sshd-session[48833]: Invalid user dark-proxy from 192.168.56.1 port 53640
+Oct 21 12:10:52 kali sshd-session[48833]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 12:10:52 kali sshd-session[48833]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.1
+Oct 21 12:10:52 kali sshd-session[48833]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 12:10:52 kali sshd-session[48833]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 12:10:55 kali sshd-session[48833]: Failed password for invalid user dark-proxy from 192.168.56.1 port 53640 ssh2
+Oct 21 12:11:12 kali sshd-session[48833]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 12:11:12 kali sshd-session[48833]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 12:11:12 kali sshd-session[48833]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 12:11:14 kali sshd-session[48833]: Failed password for invalid user dark-proxy from 192.168.56.1 port 53640 ssh2
+Oct 21 12:11:18 kali sshd-session[48833]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 12:11:18 kali sshd-session[48833]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 12:11:18 kali sshd-session[48833]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 12:11:20 kali sshd-session[48833]: Failed password for invalid user dark-proxy from 192.168.56.1 port 53640 ssh2
+Oct 21 12:11:20 kali sshd-session[48833]: Connection closed by invalid user dark-proxy 192.168.56.1 port 53640 [preauth]
+Oct 21 12:11:20 kali sshd-session[48833]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.1
+Oct 21 12:52:34 kali sshd-session[65308]: Invalid user dark-proxy from 127.0.0.1 port 60224
+Oct 21 12:52:41 kali sshd-session[65308]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 12:52:41 kali sshd-session[65308]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 21 12:52:41 kali sshd-session[65308]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 12:52:41 kali sshd-session[65308]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 12:52:43 kali sshd-session[65308]: Failed password for invalid user dark-proxy from 127.0.0.1 port 60224 ssh2
+Oct 21 12:53:05 kali sshd-session[65308]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 12:53:05 kali sshd-session[65308]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 12:53:05 kali sshd-session[65308]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 12:53:07 kali sshd-session[65308]: Failed password for invalid user dark-proxy from 127.0.0.1 port 60224 ssh2
+Oct 21 12:54:36 kali sshd[920]: Timeout before authentication for connection from 127.0.0.1 to 127.0.0.1, pid = 65308
+Oct 21 13:00:29 kali sshd-session[68854]: Invalid user dark-proxy from 127.0.0.1 port 51064
+Oct 21 13:00:34 kali sshd-session[68854]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 13:00:34 kali sshd-session[68854]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 21 13:00:34 kali sshd-session[68854]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 13:00:34 kali sshd-session[68854]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 13:00:35 kali sshd-session[68854]: Failed password for invalid user dark-proxy from 127.0.0.1 port 51064 ssh2
+Oct 21 13:00:46 kali sshd-session[68854]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 13:00:46 kali sshd-session[68854]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 13:00:46 kali sshd-session[68854]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 13:00:48 kali sshd-session[68854]: Failed password for invalid user dark-proxy from 127.0.0.1 port 51064 ssh2
+Oct 21 13:01:40 kali sshd-session[68854]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 13:01:40 kali sshd-session[68854]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 13:01:40 kali sshd-session[68854]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 13:01:42 kali sshd-session[68854]: Failed password for invalid user dark-proxy from 127.0.0.1 port 51064 ssh2
+Oct 21 13:01:43 kali sshd-session[68854]: Connection closed by invalid user dark-proxy 127.0.0.1 port 51064 [preauth]
+Oct 21 13:01:43 kali sshd-session[68854]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 21 13:01:59 kali sshd-session[69435]: Invalid user dark-proxy from 127.0.0.1 port 56206
+Oct 21 13:02:04 kali sshd-session[69435]: pam_unix(sshd:auth): check pass; user unknown
+Oct 21 13:02:04 kali sshd-session[69435]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Oct 21 13:02:04 kali sshd-session[69435]: pam_winbind(sshd:auth): getting password (0x00000388)
+Oct 21 13:02:04 kali sshd-session[69435]: pam_winbind(sshd:auth): pam_get_item returned a password
+Oct 21 13:02:06 kali sshd-session[69435]: Failed password for invalid user dark-proxy from 127.0.0.1 port 56206 ssh2
+Oct 21 13:04:01 kali sshd[920]: Timeout before authentication for connection from 127.0.0.1 to 127.0.0.1, pid = 69435
+Oct 21 13:22:02 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 21 13:22:02 kali sshd[920]: Received signal 15; terminating.
+Oct 21 13:22:02 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 21 13:22:02 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot efa6c01b1ee443be990a6b31adcc3cb1 --
+Oct 28 10:33:37 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Oct 28 10:33:37 kali sshd[960]: Server listening on 0.0.0.0 port 22.
+Oct 28 10:33:37 kali sshd[960]: Server listening on :: port 22.
+Oct 28 10:33:37 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Oct 28 12:24:21 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Oct 28 12:24:21 kali sshd[960]: Received signal 15; terminating.
+Oct 28 12:24:21 kali systemd[1]: ssh.service: Deactivated successfully.
+Oct 28 12:24:21 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 05c16db815d247519e4512eb3a6128c4 --
+Nov 04 10:07:15 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 04 10:07:15 kali sshd[912]: Server listening on 0.0.0.0 port 22.
+Nov 04 10:07:15 kali sshd[912]: Server listening on :: port 22.
+Nov 04 10:07:15 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 04 10:35:22 kali sshd-session[14239]: Invalid user dark-proxy from 127.0.0.1 port 40838
+Nov 04 10:35:25 kali sshd-session[14239]: pam_unix(sshd:auth): check pass; user unknown
+Nov 04 10:35:25 kali sshd-session[14239]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 04 10:35:25 kali sshd-session[14239]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 04 10:35:25 kali sshd-session[14239]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 04 10:35:27 kali sshd-session[14239]: Failed password for invalid user dark-proxy from 127.0.0.1 port 40838 ssh2
+Nov 04 10:35:46 kali sshd-session[14239]: pam_unix(sshd:auth): check pass; user unknown
+Nov 04 10:35:46 kali sshd-session[14239]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 04 10:35:46 kali sshd-session[14239]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 04 10:35:48 kali sshd-session[14239]: Failed password for invalid user dark-proxy from 127.0.0.1 port 40838 ssh2
+Nov 04 10:35:53 kali sshd-session[14239]: pam_unix(sshd:auth): check pass; user unknown
+Nov 04 10:35:53 kali sshd-session[14239]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 04 10:35:53 kali sshd-session[14239]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 04 10:35:55 kali sshd-session[14239]: Failed password for invalid user dark-proxy from 127.0.0.1 port 40838 ssh2
+Nov 04 10:35:56 kali sshd-session[14239]: Connection closed by invalid user dark-proxy 127.0.0.1 port 40838 [preauth]
+Nov 04 10:35:56 kali sshd-session[14239]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 04 13:26:38 kali sshd[912]: Received signal 15; terminating.
+Nov 04 13:26:38 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Nov 04 13:26:38 kali systemd[1]: ssh.service: Deactivated successfully.
+Nov 04 13:26:38 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 67eed6c94a4a4b969666cca7444a6756 --
+Nov 07 08:48:01 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 07 08:48:01 kali sshd[916]: Server listening on 0.0.0.0 port 22.
+Nov 07 08:48:01 kali sshd[916]: Server listening on :: port 22.
+Nov 07 08:48:01 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 07 09:46:50 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Nov 07 09:46:50 kali sshd[916]: Received signal 15; terminating.
+Nov 07 09:46:50 kali systemd[1]: ssh.service: Deactivated successfully.
+Nov 07 09:46:50 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 00ded67205bc419c8c8146b40dbdd9a4 --
+Nov 12 06:32:06 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 12 06:32:06 kali sshd[920]: Server listening on 0.0.0.0 port 22.
+Nov 12 06:32:06 kali sshd[920]: Server listening on :: port 22.
+Nov 12 06:32:06 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 12 10:42:23 kali sshd[920]: Received signal 15; terminating.
+Nov 12 10:42:23 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Nov 12 10:42:23 kali systemd[1]: ssh.service: Deactivated successfully.
+Nov 12 10:42:23 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 2aaad08464e14313938a74e0b627bc8e --
+Nov 18 16:12:03 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 18 16:12:03 kali sshd[918]: Server listening on 0.0.0.0 port 22.
+Nov 18 16:12:03 kali sshd[918]: Server listening on :: port 22.
+Nov 18 16:12:03 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 18 16:19:36 kali sshd-session[6048]: Invalid user dark-proxy from 127.0.0.1 port 41662
+Nov 18 16:19:42 kali sshd-session[6048]: pam_unix(sshd:auth): check pass; user unknown
+Nov 18 16:19:42 kali sshd-session[6048]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 18 16:19:42 kali sshd-session[6048]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 18 16:19:42 kali sshd-session[6048]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 18 16:19:44 kali sshd-session[6048]: Failed password for invalid user dark-proxy from 127.0.0.1 port 41662 ssh2
+Nov 18 16:20:24 kali sshd-session[6048]: pam_unix(sshd:auth): check pass; user unknown
+Nov 18 16:20:24 kali sshd-session[6048]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 18 16:20:24 kali sshd-session[6048]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 18 16:20:26 kali sshd-session[6048]: Failed password for invalid user dark-proxy from 127.0.0.1 port 41662 ssh2
+Nov 18 16:20:33 kali sshd-session[6048]: pam_unix(sshd:auth): check pass; user unknown
+Nov 18 16:20:33 kali sshd-session[6048]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 18 16:20:33 kali sshd-session[6048]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 18 16:20:35 kali sshd-session[6048]: Failed password for invalid user dark-proxy from 127.0.0.1 port 41662 ssh2
+Nov 18 16:20:36 kali sshd-session[6048]: Connection closed by invalid user dark-proxy 127.0.0.1 port 41662 [preauth]
+Nov 18 16:20:36 kali sshd-session[6048]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 18 16:26:20 kali sshd-session[8763]: Invalid user dark-proxy from 127.0.0.1 port 60472
+Nov 18 16:26:38 kali sshd-session[8763]: pam_unix(sshd:auth): check pass; user unknown
+Nov 18 16:26:38 kali sshd-session[8763]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 18 16:26:38 kali sshd-session[8763]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 18 16:26:38 kali sshd-session[8763]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 18 16:26:40 kali sshd-session[8763]: Failed password for invalid user dark-proxy from 127.0.0.1 port 60472 ssh2
+Nov 18 16:28:22 kali sshd[918]: Timeout before authentication for connection from 127.0.0.1 to 127.0.0.1, pid = 8763
+-- Boot 33b3098452c343909af82d9307fa571e --
+Nov 21 08:19:35 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 21 08:19:35 kali sshd[922]: Server listening on 0.0.0.0 port 22.
+Nov 21 08:19:35 kali sshd[922]: Server listening on :: port 22.
+Nov 21 08:19:35 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 25 10:06:48 kali sshd-session[4881]: Invalid user dark-proxy from 127.0.0.1 port 43976
+Nov 25 10:06:52 kali sshd-session[4881]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:06:52 kali sshd-session[4881]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 10:06:52 kali sshd-session[4881]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:06:52 kali sshd-session[4881]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:06:54 kali sshd-session[4881]: Failed password for invalid user dark-proxy from 127.0.0.1 port 43976 ssh2
+Nov 25 10:06:58 kali sshd-session[4881]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:06:58 kali sshd-session[4881]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:06:58 kali sshd-session[4881]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:07:00 kali sshd-session[4881]: Failed password for invalid user dark-proxy from 127.0.0.1 port 43976 ssh2
+Nov 25 10:07:05 kali sshd-session[4881]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:07:05 kali sshd-session[4881]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:07:05 kali sshd-session[4881]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:07:07 kali sshd-session[4881]: Failed password for invalid user dark-proxy from 127.0.0.1 port 43976 ssh2
+Nov 25 10:07:09 kali sshd-session[4881]: Connection closed by invalid user dark-proxy 127.0.0.1 port 43976 [preauth]
+Nov 25 10:07:09 kali sshd-session[4881]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 10:22:03 kali sshd[922]: Received signal 15; terminating.
+Nov 25 10:22:03 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Nov 25 10:22:03 kali systemd[1]: ssh.service: Deactivated successfully.
+Nov 25 10:22:03 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+Nov 25 10:22:03 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 25 10:22:03 kali sshd[11134]: Server listening on 0.0.0.0 port 22.
+Nov 25 10:22:03 kali sshd[11134]: Server listening on :: port 22.
+Nov 25 10:22:03 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 25 10:22:19 kali sshd-session[11236]: Invalid user dark-proxy from 127.0.0.1 port 51104
+Nov 25 10:22:21 kali sshd-session[11236]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:22:21 kali sshd-session[11236]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 10:22:21 kali sshd-session[11236]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:22:21 kali sshd-session[11236]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:22:22 kali sshd-session[11236]: Failed password for invalid user dark-proxy from 127.0.0.1 port 51104 ssh2
+Nov 25 10:22:25 kali sshd-session[11236]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:22:25 kali sshd-session[11236]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:22:25 kali sshd-session[11236]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:22:27 kali sshd-session[11236]: Failed password for invalid user dark-proxy from 127.0.0.1 port 51104 ssh2
+Nov 25 10:22:30 kali sshd-session[11236]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:22:30 kali sshd-session[11236]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:22:30 kali sshd-session[11236]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:22:32 kali sshd-session[11236]: Failed password for invalid user dark-proxy from 127.0.0.1 port 51104 ssh2
+Nov 25 10:22:32 kali sshd-session[11236]: Connection closed by invalid user dark-proxy 127.0.0.1 port 51104 [preauth]
+Nov 25 10:22:32 kali sshd-session[11236]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 10:23:17 kali sshd[11134]: Received signal 15; terminating.
+Nov 25 10:23:17 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Nov 25 10:23:17 kali systemd[1]: ssh.service: Deactivated successfully.
+Nov 25 10:23:17 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+Nov 25 10:23:17 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 25 10:23:17 kali sshd[11612]: Server listening on 0.0.0.0 port 22.
+Nov 25 10:23:17 kali sshd[11612]: Server listening on :: port 22.
+Nov 25 10:23:17 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 25 10:23:25 kali sshd-session[11666]: Invalid user dark-proxy from 127.0.0.1 port 38842
+Nov 25 10:23:26 kali sshd-session[11666]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:23:26 kali sshd-session[11666]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 10:23:26 kali sshd-session[11666]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:23:26 kali sshd-session[11666]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:23:28 kali sshd-session[11666]: Failed password for invalid user dark-proxy from 127.0.0.1 port 38842 ssh2
+Nov 25 10:23:32 kali sshd-session[11666]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:23:32 kali sshd-session[11666]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:23:32 kali sshd-session[11666]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:23:34 kali sshd-session[11666]: Failed password for invalid user dark-proxy from 127.0.0.1 port 38842 ssh2
+Nov 25 10:23:38 kali sshd-session[11666]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:23:38 kali sshd-session[11666]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:23:38 kali sshd-session[11666]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:23:39 kali sshd-session[11666]: Failed password for invalid user dark-proxy from 127.0.0.1 port 38842 ssh2
+Nov 25 10:23:41 kali sshd-session[11666]: Connection closed by invalid user dark-proxy 127.0.0.1 port 38842 [preauth]
+Nov 25 10:23:41 kali sshd-session[11666]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 10:25:50 kali sshd[11612]: Received signal 15; terminating.
+Nov 25 10:25:50 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Nov 25 10:25:50 kali systemd[1]: ssh.service: Deactivated successfully.
+Nov 25 10:25:50 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+Nov 25 10:25:50 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 25 10:25:50 kali sshd[12585]: Server listening on 0.0.0.0 port 22.
+Nov 25 10:25:50 kali sshd[12585]: Server listening on :: port 22.
+Nov 25 10:25:50 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 25 10:25:57 kali sshd-session[12637]: Invalid user dark-proxy from 127.0.0.1 port 59142
+Nov 25 10:25:59 kali sshd-session[12637]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:25:59 kali sshd-session[12637]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 10:25:59 kali sshd-session[12637]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:25:59 kali sshd-session[12637]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:26:00 kali sshd-session[12637]: Failed password for invalid user dark-proxy from 127.0.0.1 port 59142 ssh2
+Nov 25 10:26:03 kali sshd-session[12637]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:26:03 kali sshd-session[12637]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:26:03 kali sshd-session[12637]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:26:05 kali sshd-session[12637]: Failed password for invalid user dark-proxy from 127.0.0.1 port 59142 ssh2
+Nov 25 10:26:07 kali sshd-session[12637]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 10:26:07 kali sshd-session[12637]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 10:26:07 kali sshd-session[12637]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 10:26:10 kali sshd-session[12637]: Failed password for invalid user dark-proxy from 127.0.0.1 port 59142 ssh2
+Nov 25 10:26:11 kali sshd-session[12637]: Connection closed by invalid user dark-proxy 127.0.0.1 port 59142 [preauth]
+Nov 25 10:26:11 kali sshd-session[12637]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 11:40:08 kali sshd-session[26794]: Invalid user dark-proxy from 127.0.0.1 port 53818
+Nov 25 11:40:10 kali sshd-session[26794]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 11:40:10 kali sshd-session[26794]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 11:40:10 kali sshd-session[26794]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 11:40:10 kali sshd-session[26794]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 11:40:12 kali sshd-session[26794]: Failed password for invalid user dark-proxy from 127.0.0.1 port 53818 ssh2
+Nov 25 11:40:16 kali sshd-session[26794]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 11:40:16 kali sshd-session[26794]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 11:40:16 kali sshd-session[26794]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 11:40:18 kali sshd-session[26794]: Failed password for invalid user dark-proxy from 127.0.0.1 port 53818 ssh2
+Nov 25 11:40:22 kali sshd-session[26794]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 11:40:22 kali sshd-session[26794]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 11:40:22 kali sshd-session[26794]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 11:40:24 kali sshd-session[26794]: Failed password for invalid user dark-proxy from 127.0.0.1 port 53818 ssh2
+Nov 25 11:40:25 kali sshd-session[26794]: Connection closed by invalid user dark-proxy 127.0.0.1 port 53818 [preauth]
+Nov 25 11:40:25 kali sshd-session[26794]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 11:41:17 kali sshd-session[27251]: Invalid user dark-proxy from 127.0.0.1 port 56708
+Nov 25 11:41:19 kali sshd-session[27251]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 11:41:19 kali sshd-session[27251]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Nov 25 11:41:19 kali sshd-session[27251]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 11:41:19 kali sshd-session[27251]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 11:41:21 kali sshd-session[27251]: Failed password for invalid user dark-proxy from 127.0.0.1 port 56708 ssh2
+Nov 25 11:41:56 kali sshd-session[27251]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 11:41:56 kali sshd-session[27251]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 11:41:56 kali sshd-session[27251]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 11:41:57 kali sshd-session[27251]: Failed password for invalid user dark-proxy from 127.0.0.1 port 56708 ssh2
+Nov 25 11:42:00 kali sshd-session[27251]: pam_unix(sshd:auth): check pass; user unknown
+Nov 25 11:42:00 kali sshd-session[27251]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 25 11:42:00 kali sshd-session[27251]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 25 11:42:02 kali sshd-session[27251]: Failed password for invalid user dark-proxy from 127.0.0.1 port 56708 ssh2
+Nov 25 11:42:02 kali sshd-session[27251]: Connection closed by invalid user dark-proxy 127.0.0.1 port 56708 [preauth]
+Nov 25 11:42:02 kali sshd-session[27251]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+-- Boot c12d238464a2407e8dcbb075cb37325f --
+Nov 28 16:55:58 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 28 16:55:58 kali sshd[892]: Server listening on 0.0.0.0 port 22.
+Nov 28 16:55:58 kali sshd[892]: Server listening on :: port 22.
+Nov 28 16:55:58 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 04 14:45:55 kali sshd[892]: Received signal 15; terminating.
+Dec 04 14:45:55 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Dec 04 14:45:55 kali systemd[1]: ssh.service: Deactivated successfully.
+Dec 04 14:45:55 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 180e29ccd6fb4fed809577a5369a2aad --
+Dec 04 14:45:59 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 04 14:45:59 kali sshd[866]: Server listening on 0.0.0.0 port 22.
+Dec 04 14:45:59 kali sshd[866]: Server listening on :: port 22.
+Dec 04 14:45:59 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot 375e3d568efc40c1bc7e36943f46a362 --
+Dec 15 20:33:03 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 15 20:33:04 kali sshd[880]: Server listening on 0.0.0.0 port 22.
+Dec 15 20:33:04 kali sshd[880]: Server listening on :: port 22.
+Dec 15 20:33:04 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 31 06:08:29 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Dec 31 06:08:29 kali sshd[880]: Received signal 15; terminating.
+Dec 31 06:08:29 kali systemd[1]: ssh.service: Deactivated successfully.
+Dec 31 06:08:29 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 28195579257f4a61b2419ea54cadc2e9 --
+Jan 04 04:04:09 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 04 04:04:09 kali sshd[919]: Server listening on 0.0.0.0 port 22.
+Jan 04 04:04:09 kali sshd[919]: Server listening on :: port 22.
+Jan 04 04:04:09 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 04 04:50:28 kali sshd[919]: Received signal 15; terminating.
+Jan 04 04:50:28 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Jan 04 04:50:28 kali systemd[1]: ssh.service: Deactivated successfully.
+Jan 04 04:50:28 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot cf04ab0bfde3424f998311be0274b7a5 --
+Jan 12 17:02:49 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 12 17:02:49 kali sshd[949]: Server listening on 0.0.0.0 port 22.
+Jan 12 17:02:49 kali sshd[949]: Server listening on :: port 22.
+Jan 12 17:02:49 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot ff3c5bd53282435591257bd048e101fe --
+Jan 18 18:47:06 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 18 18:47:07 kali sshd[882]: Server listening on 0.0.0.0 port 22.
+Jan 18 18:47:07 kali sshd[882]: Server listening on :: port 22.
+Jan 18 18:47:07 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 20 13:26:36 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Jan 20 13:26:36 kali sshd[882]: Received signal 15; terminating.
+Jan 20 13:26:36 kali systemd[1]: ssh.service: Deactivated successfully.
+Jan 20 13:26:36 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 91579adad24c4e3ca74f48067ccb5f5a --
+Jan 21 17:06:08 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 21 17:06:08 kali sshd[916]: Server listening on 0.0.0.0 port 22.
+Jan 21 17:06:08 kali sshd[916]: Server listening on :: port 22.
+Jan 21 17:06:08 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 21 19:13:31 kali sshd[916]: Received signal 15; terminating.
+Jan 21 19:13:31 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Jan 21 19:13:31 kali systemd[1]: ssh.service: Deactivated successfully.
+Jan 21 19:13:31 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot b6355e99915449dba75fcba238ec0fde --
+Jan 22 08:10:03 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 22 08:10:03 kali sshd[920]: Server listening on 0.0.0.0 port 22.
+Jan 22 08:10:03 kali sshd[920]: Server listening on :: port 22.
+Jan 22 08:10:03 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 22 12:35:52 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Jan 22 12:35:52 kali sshd[920]: Received signal 15; terminating.
+Jan 22 12:35:52 kali systemd[1]: ssh.service: Deactivated successfully.
+Jan 22 12:35:52 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 4840cbf0101d462dabca64c6e4b1a80b --
+Jan 23 16:41:39 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 23 16:41:39 kali sshd[920]: Server listening on 0.0.0.0 port 22.
+Jan 23 16:41:39 kali sshd[920]: Server listening on :: port 22.
+Jan 23 16:41:39 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 23 17:39:50 kali sshd[920]: Received signal 15; terminating.
+Jan 23 17:39:50 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Jan 23 17:39:50 kali systemd[1]: ssh.service: Deactivated successfully.
+Jan 23 17:39:50 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 6221bcff45f84db4bb2905fe182b35ba --
+Jan 26 16:43:51 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 26 16:43:51 kali sshd[932]: Server listening on 0.0.0.0 port 22.
+Jan 26 16:43:51 kali sshd[932]: Server listening on :: port 22.
+Jan 26 16:43:51 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 26 18:25:24 kali sshd[932]: Received signal 15; terminating.
+Jan 26 18:25:24 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Jan 26 18:25:24 kali systemd[1]: ssh.service: Deactivated successfully.
+Jan 26 18:25:24 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 930907faf6ef4546963eeb5a27e11dd8 --
+Jan 26 19:55:40 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 26 19:55:41 kali sshd[928]: Server listening on 0.0.0.0 port 22.
+Jan 26 19:55:41 kali sshd[928]: Server listening on :: port 22.
+Jan 26 19:55:41 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 26 21:42:45 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Jan 26 21:42:45 kali sshd[928]: Received signal 15; terminating.
+Jan 26 21:42:45 kali systemd[1]: ssh.service: Deactivated successfully.
+Jan 26 21:42:45 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot d2f032a08764472c8dd93e2a1ab92983 --
+Jan 27 08:20:07 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Jan 27 08:20:07 kali sshd[913]: Server listening on 0.0.0.0 port 22.
+Jan 27 08:20:07 kali sshd[913]: Server listening on :: port 22.
+Jan 27 08:20:07 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Jan 29 12:11:41 kali sshd[913]: Received signal 15; terminating.
+Jan 29 12:11:41 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Jan 29 12:11:41 kali systemd[1]: ssh.service: Deactivated successfully.
+Jan 29 12:11:41 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot a90622ae2b4f49fba362da05e22cec5f --
+Feb 02 05:26:40 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 02 05:26:41 kali sshd[965]: Server listening on 0.0.0.0 port 22.
+Feb 02 05:26:41 kali sshd[965]: Server listening on :: port 22.
+Feb 02 05:26:41 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 02 08:59:02 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 02 08:59:02 kali sshd[965]: Received signal 15; terminating.
+Feb 02 08:59:02 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 02 08:59:02 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 95644df54cb14ede8db3bac0154f9b8d --
+Feb 02 17:51:33 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 02 17:51:34 kali sshd[911]: Server listening on 0.0.0.0 port 22.
+Feb 02 17:51:34 kali sshd[911]: Server listening on :: port 22.
+Feb 02 17:51:34 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 03 13:58:51 kali sshd[911]: Received signal 15; terminating.
+Feb 03 13:58:51 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 03 13:58:51 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 03 13:58:51 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 57aab7545dda4ec3b24aa350702d1c8c --
+Feb 05 08:25:17 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 05 08:25:17 kali sshd[958]: Server listening on 0.0.0.0 port 22.
+Feb 05 08:25:17 kali sshd[958]: Server listening on :: port 22.
+Feb 05 08:25:17 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 05 13:37:05 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 05 13:37:05 kali sshd[958]: Received signal 15; terminating.
+Feb 05 13:37:05 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 05 13:37:05 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 6a2396b9671a4922a156a22d375005e7 --
+Feb 11 11:04:53 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 11 11:04:53 kali sshd[915]: Server listening on 0.0.0.0 port 22.
+Feb 11 11:04:53 kali sshd[915]: Server listening on :: port 22.
+Feb 11 11:04:53 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 11 12:43:51 kali sshd[915]: Received signal 15; terminating.
+Feb 11 12:43:51 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 11 12:43:51 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 11 12:43:51 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 01ccd6799e1949018a9f218394397e8b --
+Feb 12 09:09:52 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 12 09:09:52 kali sshd[945]: Server listening on 0.0.0.0 port 22.
+Feb 12 09:09:52 kali sshd[945]: Server listening on :: port 22.
+Feb 12 09:09:52 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 12 15:42:04 kali sshd[945]: Received signal 15; terminating.
+Feb 12 15:42:04 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 12 15:42:04 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 12 15:42:04 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 8420989b24974836bfa053451ae07432 --
+Feb 17 15:48:57 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 17 15:48:57 kali sshd[967]: Server listening on 0.0.0.0 port 22.
+Feb 17 15:48:57 kali sshd[967]: Server listening on :: port 22.
+Feb 17 15:48:57 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 17 22:00:18 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 17 22:00:18 kali sshd[967]: Received signal 15; terminating.
+Feb 17 22:00:18 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 17 22:00:18 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot cbc7f8d9c0304583b5b6bb8ba7db7479 --
+Feb 19 08:18:56 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 19 08:18:57 kali sshd[932]: Server listening on 0.0.0.0 port 22.
+Feb 19 08:18:57 kali sshd[932]: Server listening on :: port 22.
+Feb 19 08:18:57 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 19 11:45:10 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 19 11:45:10 kali sshd[932]: Received signal 15; terminating.
+Feb 19 11:45:10 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 19 11:45:10 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 809cff1c307743bfa8e1bd461c7ef725 --
+Feb 19 11:45:50 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 19 11:45:50 kali sshd[911]: Server listening on 0.0.0.0 port 22.
+Feb 19 11:45:50 kali sshd[911]: Server listening on :: port 22.
+Feb 19 11:45:50 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 19 14:02:30 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 19 14:02:30 kali sshd[911]: Received signal 15; terminating.
+Feb 19 14:02:30 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 19 14:02:30 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot daf56185aa3b431cbba7ac8ce5af18d4 --
+Feb 24 12:01:51 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 24 12:01:51 kali sshd[997]: Server listening on 0.0.0.0 port 22.
+Feb 24 12:01:51 kali sshd[997]: Server listening on :: port 22.
+Feb 24 12:01:51 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 24 13:50:55 kali sshd[997]: Received signal 15; terminating.
+Feb 24 13:50:55 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 24 13:50:55 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 24 13:50:55 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 04f49de8a8fb4a5c9caccc253638bf05 --
+Feb 26 08:15:15 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 26 08:15:16 kali sshd[954]: Server listening on 0.0.0.0 port 22.
+Feb 26 08:15:16 kali sshd[954]: Server listening on :: port 22.
+Feb 26 08:15:16 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 26 09:15:13 kali sshd[954]: Received signal 15; terminating.
+Feb 26 09:15:13 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 26 09:15:13 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 26 09:15:13 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+Feb 26 09:15:13 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 26 09:15:13 kali sshd[27937]: Server listening on 0.0.0.0 port 22.
+Feb 26 09:15:13 kali sshd[27937]: Server listening on :: port 22.
+Feb 26 09:15:13 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 26 09:47:00 kali sshd[27937]: Received signal 15; terminating.
+Feb 26 09:47:00 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 26 09:47:00 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 26 09:47:00 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+Feb 26 09:47:00 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 26 09:47:00 kali sshd[115366]: Server listening on 0.0.0.0 port 22.
+Feb 26 09:47:00 kali sshd[115366]: Server listening on :: port 22.
+Feb 26 09:47:00 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 26 10:16:12 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 26 10:16:12 kali sshd[115366]: Received signal 15; terminating.
+Feb 26 10:16:12 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 26 10:16:12 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 0550829d1b5e43189e1f8437c208f7df --
+Feb 26 10:16:55 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 26 10:16:55 kali sshd[819]: Server listening on 0.0.0.0 port 22.
+Feb 26 10:16:55 kali sshd[819]: Server listening on :: port 22.
+Feb 26 10:16:55 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 26 13:29:49 kali sshd[819]: Received signal 15; terminating.
+Feb 26 13:29:49 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Feb 26 13:29:49 kali systemd[1]: ssh.service: Deactivated successfully.
+Feb 26 13:29:49 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot d60de9aa66cb4a7ea0fc5a9c7d8d74c2 --
+Mar 05 08:22:31 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 05 08:22:31 kali sshd[939]: Server listening on 0.0.0.0 port 22.
+Mar 05 08:22:31 kali sshd[939]: Server listening on :: port 22.
+Mar 05 08:22:31 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 05 12:41:38 kali sshd[939]: Received signal 15; terminating.
+Mar 05 12:41:38 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 05 12:41:38 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 05 12:41:38 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 79abfc41174c4ff888686b05cf6871fc --
+Mar 06 15:10:56 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 06 15:10:56 kali sshd[871]: Server listening on 0.0.0.0 port 22.
+Mar 06 15:10:56 kali sshd[871]: Server listening on :: port 22.
+Mar 06 15:10:56 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 06 16:41:58 kali sshd[871]: Received signal 15; terminating.
+Mar 06 16:41:58 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 06 16:41:58 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 06 16:41:58 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 3f4315b29b46451185de40cb65fb3f5d --
+Mar 07 16:53:04 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 07 16:53:04 kali sshd[875]: Server listening on 0.0.0.0 port 22.
+Mar 07 16:53:04 kali sshd[875]: Server listening on :: port 22.
+Mar 07 16:53:04 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 07 19:24:01 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 07 19:24:01 kali sshd[875]: Received signal 15; terminating.
+Mar 07 19:24:01 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 07 19:24:01 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot c27a3f1aa29a4d3f94dc1975ac65a423 --
+Mar 08 09:58:51 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 08 09:58:52 kali sshd[913]: Server listening on 0.0.0.0 port 22.
+Mar 08 09:58:52 kali sshd[913]: Server listening on :: port 22.
+Mar 08 09:58:52 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot 61c12c3a1c08471ea889232bf313a457 --
+Mar 08 10:19:16 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 08 10:19:16 kali sshd[837]: Server listening on 0.0.0.0 port 22.
+Mar 08 10:19:16 kali sshd[837]: Server listening on :: port 22.
+Mar 08 10:19:16 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 08 14:15:21 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 08 14:15:21 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 08 14:15:21 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 85f2f26853b7442aa72b788c4a77a45c --
+Mar 17 08:22:22 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 17 08:22:22 kali sshd[862]: Server listening on 0.0.0.0 port 22.
+Mar 17 08:22:22 kali sshd[862]: Server listening on :: port 22.
+Mar 17 08:22:22 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 17 11:04:47 kali sshd[862]: Received signal 15; terminating.
+Mar 17 11:04:47 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 17 11:04:47 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 17 11:04:47 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot ff4cc328f77540d68bf204aaabdc65b0 --
+Mar 20 12:21:58 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 20 12:21:58 kali sshd[873]: Server listening on 0.0.0.0 port 22.
+Mar 20 12:21:58 kali sshd[873]: Server listening on :: port 22.
+Mar 20 12:21:58 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 20 12:46:07 kali sshd[873]: Received signal 15; terminating.
+Mar 20 12:46:07 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 20 12:46:07 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 20 12:46:07 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 24b0ca446bfb48eb97453904b0f54bb5 --
+Mar 24 04:21:22 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 24 04:21:22 kali sshd[878]: Server listening on 0.0.0.0 port 22.
+Mar 24 04:21:22 kali sshd[878]: Server listening on :: port 22.
+Mar 24 04:21:22 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 24 11:12:46 kali sshd[878]: Received signal 15; terminating.
+Mar 24 11:12:46 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 24 11:12:46 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 24 11:12:46 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 5a5e86a43c924cd18ada536ba4146eb9 --
+Mar 26 04:34:22 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 26 04:34:22 kali sshd[928]: Server listening on 0.0.0.0 port 22.
+Mar 26 04:34:22 kali sshd[928]: Server listening on :: port 22.
+Mar 26 04:34:22 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot d8b0420c5c604e118a0c87d2bd936964 --
+Mar 26 13:01:52 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 26 13:01:52 kali sshd[836]: Server listening on 0.0.0.0 port 22.
+Mar 26 13:01:52 kali sshd[836]: Server listening on :: port 22.
+Mar 26 13:01:52 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot 82f5bcf64c94409b9fe5ff620e3cf9f4 --
+Mar 26 14:39:16 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 26 14:39:16 kali sshd[875]: Server listening on 0.0.0.0 port 22.
+Mar 26 14:39:16 kali sshd[875]: Server listening on :: port 22.
+Mar 26 14:39:16 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 27 05:08:16 kali sshd[875]: Received signal 15; terminating.
+Mar 27 05:08:16 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 27 05:08:16 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 27 05:08:16 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+Mar 27 05:08:16 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Mar 27 05:08:16 kali sshd[62331]: Server listening on 0.0.0.0 port 22.
+Mar 27 05:08:16 kali sshd[62331]: Server listening on :: port 22.
+Mar 27 05:08:16 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Mar 27 18:59:46 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Mar 27 18:59:46 kali sshd[62331]: Received signal 15; terminating.
+Mar 27 18:59:46 kali systemd[1]: ssh.service: Deactivated successfully.
+Mar 27 18:59:46 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 59e71fe1163547e48be1006a1baa1ad4 --
+Apr 03 11:06:22 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Apr 03 11:06:23 kali sshd[997]: Server listening on 0.0.0.0 port 22.
+Apr 03 11:06:23 kali sshd[997]: Server listening on :: port 22.
+Apr 03 11:06:23 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Apr 03 11:40:46 kali sshd[997]: Received signal 15; terminating.
+Apr 03 11:40:46 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Apr 03 11:40:47 kali systemd[1]: ssh.service: Deactivated successfully.
+Apr 03 11:40:47 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 5923b311accd44eaa69d025634f2946a --
+Apr 05 11:18:59 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Apr 05 11:18:59 kali sshd[872]: Server listening on 0.0.0.0 port 22.
+Apr 05 11:18:59 kali sshd[872]: Server listening on :: port 22.
+Apr 05 11:18:59 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Apr 05 12:02:14 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Apr 05 12:02:14 kali sshd[872]: Received signal 15; terminating.
+Apr 05 12:02:14 kali systemd[1]: ssh.service: Deactivated successfully.
+Apr 05 12:02:14 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot be098a807b134fa1b50dde69d3ec8144 --
+Apr 07 08:14:40 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Apr 07 08:14:40 kali sshd[887]: Server listening on 0.0.0.0 port 22.
+Apr 07 08:14:40 kali sshd[887]: Server listening on :: port 22.
+Apr 07 08:14:40 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Apr 07 13:06:18 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Apr 07 13:06:18 kali sshd[887]: Received signal 15; terminating.
+Apr 07 13:06:18 kali systemd[1]: ssh.service: Deactivated successfully.
+Apr 07 13:06:18 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot f4f461d41a6345feb75735a77c7eed90 --
+Apr 08 05:06:14 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Apr 08 05:06:15 kali sshd[1012]: Server listening on 0.0.0.0 port 22.
+Apr 08 05:06:15 kali sshd[1012]: Server listening on :: port 22.
+Apr 08 05:06:15 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Apr 08 05:56:56 kali sshd[1012]: Received signal 15; terminating.
+Apr 08 05:56:56 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Apr 08 05:56:56 kali systemd[1]: ssh.service: Deactivated successfully.
+Apr 08 05:56:56 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 20ec7863d6d64873872016dc4f3e2bf2 --
+Apr 13 18:52:48 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Apr 13 18:52:48 kali sshd[878]: Server listening on 0.0.0.0 port 22.
+Apr 13 18:52:48 kali sshd[878]: Server listening on :: port 22.
+Apr 13 18:52:48 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot 728b0762a2304b2b8aefde33d3f33c22 --
+Apr 16 16:46:37 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Apr 16 16:46:37 kali sshd[890]: Server listening on 0.0.0.0 port 22.
+Apr 16 16:46:37 kali sshd[890]: Server listening on :: port 22.
+Apr 16 16:46:37 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Apr 16 16:57:43 kali systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Apr 16 16:57:43 kali sshd[890]: Received signal 15; terminating.
+Apr 16 16:57:43 kali systemd[1]: ssh.service: Deactivated successfully.
+Apr 16 16:57:43 kali systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 41eb78a5caf54179a7da739cfe877c3e --
+Apr 21 08:38:08 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Apr 21 08:38:09 kali sshd[878]: Server listening on 0.0.0.0 port 22.
+Apr 21 08:38:09 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Apr 21 08:38:09 kali sshd[878]: Server listening on :: port 22.
+-- Boot 51e380f398174f50a3b16bee34fe8601 --
+Apr 28 14:36:40 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Apr 28 14:36:40 kali sshd[882]: Server listening on 0.0.0.0 port 22.
+Apr 28 14:36:40 kali sshd[882]: Server listening on :: port 22.
+Apr 28 14:36:40 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
+Failed password for root from 192.168.1.100 port 22 ssh2
